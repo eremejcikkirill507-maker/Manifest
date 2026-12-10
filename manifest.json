@@ -1,0 +1,119 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://github.com/eremejcikkirill507-maker/Manifest",
+  "@type": "sc:Manifest",
+  "label": "Архивные документы",
+  "description": "Цифровая коллекция архивных документов из фонда ГА РФ.",
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p1",
+          "@type": "sc:Canvas",
+          "label": "Лист 1 (GARF_5325_9_223_30_25)",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://raw.githubusercontent.com/eremejcikkirill507-maker/Manifest/main/GARF_5325_9_223_30_25.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p1"
+            }
+          ]
+        },
+        {
+          "@id": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p2",
+          "@type": "sc:Canvas",
+          "label": "Лист 2 (GARF_5325_9_223_30_26)",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://raw.githubusercontent.com/eremejcikkirill507-maker/Manifest/main/GARF_5325_9_223_30_26.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p2"
+            }
+          ]
+        },
+        {
+          "@id": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p3",
+          "@type": "sc:Canvas",
+          "label": "Лист 3 (GARF_5325_9_223_30_29)",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://raw.githubusercontent.com/eremejcikkirill507-maker/Manifest/main/GARF_5325_9_223_30_29.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p3"
+            }
+          ]
+        },
+        {
+          "@id": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p4",
+          "@type": "sc:Canvas",
+          "label": "Лист 4 (GARF_5325_9_223_30_30)",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://raw.githubusercontent.com/eremejcikkirill507-maker/Manifest/main/GARF_5325_9_223_30_30.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p4"
+            }
+          ]
+        },
+        {
+          "@id": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p5",
+          "@type": "sc:Canvas",
+          "label": "Лист 5 (GARF_5325_9_30_27)",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://raw.githubusercontent.com/eremejcikkirill507-maker/Manifest/main/GARF_5325_9_30_27.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://github.com/eremejcikkirill507-maker/Manifest/canvas/p5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
